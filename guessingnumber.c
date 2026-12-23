@@ -9,7 +9,7 @@ int main()
         guess;
     int no_of_attempts = 0;
     srand(time(NULL));
-    random = rand() % 10 + 1;
+    random = rand() % 100 + 1;
     printf("%d", random);
     printf("welcome to the number guessing game..!!");
 
@@ -30,6 +30,8 @@ int main()
         else
         {
             printf("congratulation..!!! you won the game in %d attempts", no_of_attempts);
+            printf
+                (" Bye Bye , Thanks for playing \n Developed by : tanishkabhardwajj");
         }
     } while (guess != random);
     return 0;
